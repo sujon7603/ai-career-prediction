@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+ai-ml/data/users.db
+*.db
+.DS_Store
